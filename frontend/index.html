@@ -1,0 +1,75 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>DEFI Bank (Local)</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/ethers@6.8.0/dist/ethers.umd.min.js"></script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <div class="navbar">
+    <div class="logo">💠 DEFI Bank</div>
+    <div class="theme-toggle" id="themeToggle">🌙</div>
+  </div>
+
+  <div class="container">
+    <h1>Welcome to DEFI Bank (Local)</h1>
+    <div id="status" class="status">🔴 Not connected</div>
+
+    <div class="grid">
+      <section class="card">
+        <h2>👤 Your Wallet</h2>
+        <div><strong>Address:</strong> <span id="addr">—</span></div>
+        <div><strong>Balance:</strong> <span id="helaBalance">—</span></div>
+        <div class="btn-group">
+          <button id="connectBtn" class="primary">🔗 Connect Wallet</button>
+          <button id="faucetBtn" class="secondary">💧 Get HELA</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>🏦 Vault (Savings)</h2>
+        <input id="vaultAmount" placeholder="Enter amount..." />
+        <div class="btn-group">
+          <button id="vaultDeposit" class="primary">💰 Deposit</button>
+          <button id="vaultWithdraw" class="secondary">💸 Withdraw</button>
+        </div>
+        <div class="info">Vault Balance: <span id="vaultBal">—</span></div>
+        <div class="info">Accrued Interest: <span id="vaultInterest">—</span></div>
+      </section>
+
+      <section class="card">
+        <h2>💹 Lending Pool</h2>
+        <input id="collateralAmount" placeholder="Collateral amount..." />
+        <button id="collateralDeposit" class="primary">🏗 Deposit Collateral</button>
+        <input id="borrowAmount" placeholder="Borrow amount..." />
+        <button id="borrowBtn" class="secondary">💵 Borrow</button>
+        <input id="repayAmount" placeholder="Repay amount..." />
+        <button id="repayBtn" class="secondary">💱 Repay</button>
+        <div class="info">Collateral: <span id="collateralBal">—</span></div>
+        <div class="info">Debt: <span id="debtBal">—</span></div>
+      </section>
+
+      <section class="card">
+        <h2>🔥 Staking</h2>
+        <input id="stakeAmt" placeholder="Stake amount..." />
+        <button id="stakeBtn" class="primary">📈 Stake</button>
+        <input id="unstakeAmt" placeholder="Unstake amount..." />
+        <button id="unstakeBtn" class="secondary">📉 Unstake</button>
+        <button id="claimBtn" class="highlight">🎁 Claim Rewards</button>
+        <div class="info">Staked: <span id="stakedBal">—</span></div>
+        <div class="info">Earned: <span id="earned">—</span></div>
+      </section>
+    </div>
+
+    <div class="logs">
+      <h3>🧾 Activity Log</h3>
+      <pre id="logs"></pre>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+</body>
+</html>

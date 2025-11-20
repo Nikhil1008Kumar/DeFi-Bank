@@ -1,0 +1,20 @@
+{
+  "name": "defi-hela",
+  "version": "1.0.0",
+  "description": "Local DeFi Bank with Hela token",
+  "scripts": {
+    "node": "npx hardhat node",
+    "deploy": "npx hardhat run --network localhost scripts/deploy.js",
+    "start-frontend": "npx http-server frontend -c-1 -p 8080"
+  },
+  "dependencies": {
+    "ethers": "^6.0.0",
+    "hardhat": "^2.18.0",
+    "http-server": "^14.1.1",
+    "dotenv": "^16.0.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "@openzeppelin/contracts": "^4.9.0"
+  }
+}
